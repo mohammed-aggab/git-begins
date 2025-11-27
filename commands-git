@@ -3,3 +3,5 @@ git add(*,.)
 git commit -m ""
 git push
 git pull [<options>] [<dépôt> [<spécification-de-référence>…​]]
+git branch
+git switch
